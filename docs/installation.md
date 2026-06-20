@@ -1,6 +1,6 @@
 # Immich Installation
 
-// 07-06-2026
+**07-06-2026**
 
 - https://docs.immich.app/install/docker-compose/
 - https://leothelegion.net/2025/05/18/installing-docker-and-docker-compose-on-raspberry-pi/
@@ -76,6 +76,12 @@ UUID=0db78c29-5503-45ef-87b6-05ea1b0ef48a       /mnt/data    ext4    defaults,au
 ```
 
 ## Install Immich
+
+```sh
+sudo mkdir -p /mnt/data/immich
+```
+
+**Docker compose**
 
 1. Create a new file in `/mnt/data/immich` directory `sudo nano .env`
 2. Create a new file in `/mnt/data/immich` directory `sudo nano docker-compose.yml`

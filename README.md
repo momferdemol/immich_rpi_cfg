@@ -5,7 +5,7 @@
   Created: 07-06-2026
 </pre>
 
-# Frigate
+# Immich
 
 - [Docker Compose](.docker/docker-compose.yml)
 - [Installation Steps](./docs/installation.md)
