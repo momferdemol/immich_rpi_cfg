@@ -43,7 +43,7 @@ curl -sSL https://get.docker.com | sh
 
 ```sh
 sudo usermod -aG docker $USER
-reboot
+sudo reboot
 ```
 
 Test if docker is correctly installed.
@@ -72,7 +72,7 @@ If you see a version, you’re all set.
 8. sudo nano /etc/fstab
 
 ```sh
-UUID=d6b1294b-f115-49d0-9026-03258c60814f       /mnt/data    ext4    defaults,auto,users,exec,rw,nofail      0       0
+UUID=0db78c29-5503-45ef-87b6-05ea1b0ef48a       /mnt/data    ext4    defaults,auto,users,exec,rw,nofail      0       0
 ```
 
 ## Install Immich
@@ -82,7 +82,9 @@ UUID=d6b1294b-f115-49d0-9026-03258c60814f       /mnt/data    ext4    defaults,au
 
 ## Let's Go
 
-- docker-compose up -d
-- docker logs immich_server
-- docker compose down
-- docker compose up -d --force-recreate
+```sh
+docker-compose up -d
+docker logs immich_server
+docker compose down
+docker compose up -d --force-recreate
+```
