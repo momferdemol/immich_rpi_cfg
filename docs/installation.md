@@ -89,7 +89,7 @@ sudo mkdir -p /mnt/data/immich
 ## Let's Go
 
 ```sh
-docker-compose up -d
+docker compose up -d
 docker logs immich_server
 docker compose down
 docker compose up -d --force-recreate

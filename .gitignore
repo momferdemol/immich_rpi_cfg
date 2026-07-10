@@ -1,2 +1,6 @@
 # MacBook
 .DS_Store
+
+# Environment
+.devenv
+node_modules
