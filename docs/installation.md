@@ -4,6 +4,8 @@
 
 - https://docs.immich.app/install/docker-compose/
 - https://leothelegion.net/2025/05/18/installing-docker-and-docker-compose-on-raspberry-pi/
+- https://aicybr.com/blog/immich-complete-self-hosting-guide
+- https://docs.immich.app/guides/template-backup-script/
 
 ## Raspberry Pi
 
@@ -90,7 +92,8 @@ sudo mkdir -p /mnt/data/immich
 
 ```sh
 docker compose up -d
-docker logs immich_server
+docker compose ps
+docker compose logs -f
 docker compose down
 docker compose up -d --force-recreate
 ```
